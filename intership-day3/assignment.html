@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Registration Form</h1>
+        <form>
+            <label>full name</label>
+            <input type="text" placeholder="enter your name">
+            <label>email</label>
+            <input type="email" placeholder="enter your email">
+            <label>password</label>
+            <input type="password" placeholder="enter your password">
+            <label>phone no</label>
+            <input type="tel" placeholder="enter your phone no">
+            <label>date of birth</label>
+            <input type="date">
+
+            <label>Select course</label>
+            <select>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                <option>React</option>
+            </select>
+
+            <label>Gender</label>
+            <div class="gender">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+            <label>Address</label>
+            <textarea rows="4" placeholder="Enter address"></textarea>
+            <button type="submit">register</button>
+        </form>
+        <h2>student data table</h2>
+        <table border="1">
+            <tr>
+                <th>id</th>
+                <th>name</th>
+                <th>course</th>
+                <th>city</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td>rohan</td>
+                <td>html</td>
+                <td>wai</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td>sai</td>
+                <td>css</td>
+                <td>pune</td>
+            </tr>
+            <tr>
+                <td>03</td>
+                <td>radha</td>
+                <td>javascript</td>
+                <td>chandak</td>
+            </tr>
+            <tr>
+                <td>04</td>
+                <td>karan</td>
+                <td>react</td>
+                <td>junner</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>
